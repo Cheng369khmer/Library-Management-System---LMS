@@ -1,0 +1,23 @@
+/* src/index.css */
+
+/* លុបគម្លាតដើមទាំងអស់ចេញ (CSS Reset) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #1a1b26; /* ពណ៌ផ្ទៃខាងក្រោយ Dark Theme */
+}
+
+/* កំណត់ឲ្យ Root Container លាតពេញអេក្រង់ ១០០% */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
